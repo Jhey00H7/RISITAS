@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RISITAS - Librería en Catac, Recuay</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --color-primary: #F97316;
+            --color-primary-dark: #EA580C;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <script>
+        if (window.location.pathname === '/index.html' || window.location.pathname === '/') {
+            if (window.location.pathname === '/index.html') {
+                window.location.replace('/');
+            }
+        }
+    </script>
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <a href="/" class="flex items-center space-x-2">
+                        <div class="w-10 h-10 bg-orange-500 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-book text-white text-lg"></i>
+                        </div>
+                        <span class="text-xl font-bold text-gray-800 hidden sm:inline">RISITAS</span>
+                    </a>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-orange-500 transition">Inicio</a>
+                    <a href="productos.html" class="text-gray-700 hover:text-orange-500 transition">Catálogo</a>
+                    <a href="blog.html" class="text-gray-700 hover:text-orange-500 transition">Blog</a>
+                    <a href="nosotros.html" class="text-gray-700 hover:text-orange-500 transition">Nosotros</a>
+                    <a href="contacto.html" class="text-gray-700 hover:text-orange-500 transition">Contacto</a>
+                </div>
+
+                <!-- Right Side -->
+                <div class="flex items-center space-x-4">
+                    <button class="text-gray-700 hover:text-orange-500 transition">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <a href="carrito.html" class="relative">
+                        <i class="fas fa-shopping-cart text-gray-700 hover:text-orange-500 transition text-lg"></i>
+                        <span class="absolute -top-2 -right-2 bg-orange-500 text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">0</span>
+                    </a>
+                    <button class="md:hidden text-gray-700 hover:text-orange-500">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-orange-500 to-orange-600 text-white py-20 md:py-32">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div class="space-y-6">
+                    <h1 class="text-4xl md:text-5xl font-bold leading-tight">
+                        Bienvenido a <span class="text-white">RISITAS</span>
+                    </h1>
+                    <p class="text-lg md:text-xl text-orange-50">
+                        Tu librería de confianza en Catac. Ofrecemos libros, material educativo y artículos de papelería para toda la comunidad.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="productos.html" class="inline-block bg-white text-orange-600 font-bold py-3 px-8 rounded-lg hover:bg-gray-100 transition text-center">
+                            Ver Catálogo
+                        </a>
+                        <a href="nosotros.html" class="inline-block border-2 border-white text-white font-bold py-3 px-8 rounded-lg hover:bg-white hover:text-orange-600 transition text-center">
+                            Conoce más
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Image -->
+                <div class="hidden md:block">
+                    <div class="bg-white bg-opacity-10 rounded-lg p-8 backdrop-blur-sm">
+                        <i class="fas fa-books text-9xl text-white opacity-50"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-16 md:py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="text-center space-y-4">
+                    <div class="w-16 h-16 bg-orange-100 rounded-lg flex items-center justify-center mx-auto">
+                        <i class="fas fa-truck text-2xl text-orange-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800">Entrega Rápida</h3>
+                    <p class="text-gray-600">Entregamos en la localidad en 24 horas. También disponible pago contraentrega.</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="text-center space-y-4">
+                    <div class="w-16 h-16 bg-orange-100 rounded-lg flex items-center justify-center mx-auto">
+                        <i class="fas fa-shield-alt text-2xl text-orange-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800">Compra Segura</h3>
+                    <p class="text-gray-600">Tus datos están protegidos. Múltiples opciones de pago seguras.</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="text-center space-y-4">
+                    <div class="w-16 h-16 bg-orange-100 rounded-lg flex items-center justify-center mx-auto">
+                        <i class="fas fa-headset text-2xl text-orange-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800">Soporte 24/7</h3>
+                    <p class="text-gray-600">Estamos disponibles en WhatsApp y correo para ayudarte.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section id="productos" class="py-16 md:py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Productos Destacados</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Descubre nuestros libros y artículos más populares. Constantemente actualizamos nuestro catálogo.
+                </p>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Product Card 1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition group">
+                    <div class="relative h-64 bg-gray-200 overflow-hidden">
+                        <img src="https://via.placeholder.com/300x400?text=Cien+Años" alt="Producto" class="w-full h-full object-cover group-hover:scale-110 transition duration-300">
+                        <div class="absolute top-3 right-3 bg-orange-500 text-white px-3 py-1 rounded-full text-xs font-bold">
+                            -20%
+                        </div>
+                    </div>
+
+                    <div class="p-4 space-y-3">
+                        <h3 class="font-bold text-gray-800 line-clamp-2">Cien Años de Soledad</h3>
+                        <p class="text-sm text-gray-600">Gabriel García Márquez</p>
+                        
+                        <!-- Rating -->
+                        <div class="flex items-center space-x-1">
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star-half-alt text-yellow-400"></i>
+                            <span class="text-xs text-gray-600">(124)</span>
+                        </div>
+
+                        <!-- Price -->
+                        <div class="flex items-center space-x-2">
+                            <span class="text-2xl font-bold text-orange-500">S/ 45.00</span>
+                            <span class="text-sm text-gray-500 line-through">S/ 56.25</span>
+                        </div>
+
+                        <!-- Actions -->
+                        <div class="flex gap-2">
+                            <button onclick="addToCart(1)" class="flex-1 bg-orange-500 hover:bg-orange-600 text-white font-bold py-2 px-4 rounded-lg transition text-sm">
+                                <i class="fas fa-shopping-cart mr-1"></i> Agregar
+                            </button>
+                            <button class="flex-1 border border-orange-500 text-orange-500 hover:bg-orange-50 font-bold py-2 px-4 rounded-lg transition text-sm">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition group">
+                    <div class="relative h-64 bg-gray-200 overflow-hidden">
+                        <img src="https://via.placeholder.com/300x400?text=Don+Quijote" alt="Producto" class="w-full h-full object-cover group-hover:scale-110 transition duration-300">
+                        <div class="absolute top-3 right-3 bg-orange-500 text-white px-3 py-1 rounded-full text-xs font-bold">
+                            -15%
+                        </div>
+                    </div>
+
+                    <div class="p-4 space-y-3">
+                        <h3 class="font-bold text-gray-800 line-clamp-2">Don Quijote de la Mancha</h3>
+                        <p class="text-sm text-gray-600">Miguel de Cervantes</p>
+                        
+                        <div class="flex items-center space-x-1">
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <span class="text-xs text-gray-600">(456)</span>
+                        </div>
+
+                        <div class="flex items-center space-x-2">
+                            <span class="text-2xl font-bold text-orange-500">S/ 52.00</span>
+                            <span class="text-sm text-gray-500 line-through">S/ 61.18</span>
+                        </div>
+
+                        <div class="flex gap-2">
+                            <button onclick="addToCart(2)" class="flex-1 bg-orange-500 hover:bg-orange-600 text-white font-bold py-2 px-4 rounded-lg transition text-sm">
+                                <i class="fas fa-shopping-cart mr-1"></i> Agregar
+                            </button>
+                            <button class="flex-1 border border-orange-500 text-orange-500 hover:bg-orange-50 font-bold py-2 px-4 rounded-lg transition text-sm">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition group">
+                    <div class="relative h-64 bg-gray-200 overflow-hidden">
+                        <img src="https://via.placeholder.com/300x400?text=1984" alt="Producto" class="w-full h-full object-cover group-hover:scale-110 transition duration-300">
+                        <div class="absolute top-3 right-3 bg-orange-500 text-white px-3 py-1 rounded-full text-xs font-bold">
+                            -25%
+                        </div>
+                    </div>
+
+                    <div class="p-4 space-y-3">
+                        <h3 class="font-bold text-gray-800 line-clamp-2">1984</h3>
+                        <p class="text-sm text-gray-600">George Orwell</p>
+                        
+                        <div class="flex items-center space-x-1">
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star-half-alt text-yellow-400"></i>
+                            <span class="text-xs text-gray-600">(789)</span>
+                        </div>
+
+                        <div class="flex items-center space-x-2">
+                            <span class="text-2xl font-bold text-orange-500">S/ 38.00</span>
+                            <span class="text-sm text-gray-500 line-through">S/ 50.67</span>
+                        </div>
+
+                        <div class="flex gap-2">
+                            <button onclick="addToCart(3)" class="flex-1 bg-orange-500 hover:bg-orange-600 text-white font-bold py-2 px-4 rounded-lg transition text-sm">
+                                <i class="fas fa-shopping-cart mr-1"></i> Agregar
+                            </button>
+                            <button class="flex-1 border border-orange-500 text-orange-500 hover:bg-orange-50 font-bold py-2 px-4 rounded-lg transition text-sm">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 4 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition group">
+                    <div class="relative h-64 bg-gray-200 overflow-hidden">
+                        <img src="https://via.placeholder.com/300x400?text=Orgullo+y+Prejuicio" alt="Producto" class="w-full h-full object-cover group-hover:scale-110 transition duration-300">
+                        <div class="absolute top-3 right-3 bg-orange-500 text-white px-3 py-1 rounded-full text-xs font-bold">
+                            -10%
+                        </div>
+                    </div>
+
+                    <div class="p-4 space-y-3">
+                        <h3 class="font-bold text-gray-800 line-clamp-2">Orgullo y Prejuicio</h3>
+                        <p class="text-sm text-gray-600">Jane Austen</p>
+                        
+                        <div class="flex items-center space-x-1">
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <span class="text-xs text-gray-600">(234)</span>
+                        </div>
+
+                        <div class="flex items-center space-x-2">
+                            <span class="text-2xl font-bold text-orange-500">S/ 48.00</span>
+                            <span class="text-sm text-gray-500 line-through">S/ 53.33</span>
+                        </div>
+
+                        <div class="flex gap-2">
+                            <button onclick="addToCart(4)" class="flex-1 bg-orange-500 hover:bg-orange-600 text-white font-bold py-2 px-4 rounded-lg transition text-sm">
+                                <i class="fas fa-shopping-cart mr-1"></i> Agregar
+                            </button>
+                            <button class="flex-1 border border-orange-500 text-orange-500 hover:bg-orange-50 font-bold py-2 px-4 rounded-lg transition text-sm">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- See More Button -->
+            <div class="text-center mt-12">
+                <a href="#" class="bg-orange-500 hover:bg-orange-600 text-white font-bold py-3 px-8 rounded-lg inline-block transition">
+                    Ver Todos los Productos
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="py-16 md:py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Nuestras Categorías</h2>
+                <p class="text-gray-600">Encuentra lo que necesitas en nuestras categorías</p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
+                <!-- Category Card -->
+                <a href="#" class="group">
+                    <div class="bg-gray-100 rounded-lg p-6 text-center hover:bg-orange-100 transition">
+                        <i class="fas fa-graduation-cap text-3xl text-orange-500 mb-3 group-hover:scale-125 transition"></i>
+                        <h3 class="font-bold text-gray-800 text-sm">Escolares</h3>
+                        <p class="text-xs text-gray-600">234 productos</p>
+                    </div>
+                </a>
+
+                <a href="#" class="group">
+                    <div class="bg-gray-100 rounded-lg p-6 text-center hover:bg-orange-100 transition">
+                        <i class="fas fa-book-open text-3xl text-orange-500 mb-3 group-hover:scale-125 transition"></i>
+                        <h3 class="font-bold text-gray-800 text-sm">Literatura</h3>
+                        <p class="text-xs text-gray-600">156 productos</p>
+                    </div>
+                </a>
+
+                <a href="#" class="group">
+                    <div class="bg-gray-100 rounded-lg p-6 text-center hover:bg-orange-100 transition">
+                        <i class="fas fa-child text-3xl text-orange-500 mb-3 group-hover:scale-125 transition"></i>
+                        <h3 class="font-bold text-gray-800 text-sm">Infantiles</h3>
+                        <p class="text-xs text-gray-600">89 productos</p>
+                    </div>
+                </a>
+
+                <a href="#" class="group">
+                    <div class="bg-gray-100 rounded-lg p-6 text-center hover:bg-orange-100 transition">
+                        <i class="fas fa-calculator text-3xl text-orange-500 mb-3 group-hover:scale-125 transition"></i>
+                        <h3 class="font-bold text-gray-800 text-sm">Técnicos</h3>
+                        <p class="text-xs text-gray-600">67 productos</p>
+                    </div>
+                </a>
+
+                <a href="#" class="group">
+                    <div class="bg-gray-100 rounded-lg p-6 text-center hover:bg-orange-100 transition">
+                        <i class="fas fa-pen text-3xl text-orange-500 mb-3 group-hover:scale-125 transition"></i>
+                        <h3 class="font-bold text-gray-800 text-sm">Papelería</h3>
+                        <p class="text-xs text-gray-600">312 productos</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="nosotros" class="py-16 md:py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <!-- Image -->
+                <div class="hidden md:block">
+                    <div class="bg-gradient-to-br from-orange-400 to-orange-600 rounded-lg h-96 flex items-center justify-center">
+                        <i class="fas fa-store text-9xl text-white opacity-30"></i>
+                    </div>
+                </div>
+
+                <!-- Content -->
+                <div class="space-y-6">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800">Sobre RISITAS</h2>
+                    <p class="text-gray-600 leading-relaxed">
+                        RISITAS es una librería ubicada en Catac, Recuay, Áncash, Perú. Desde nuestra fundación el 07 de enero de 2024, nos hemos comprometido a ser líderes en la región en la venta de productos educativos con un alto nivel de confianza y servicio.
+                    </p>
+                    <p class="text-gray-600 leading-relaxed">
+                        <strong>Nuestra Misión:</strong> Brindar productos de calidad con servicio cercano, eficiente y comprometido con la educación y la lectura.
+                    </p>
+                    <p class="text-gray-600 leading-relaxed">
+                        <strong>Nuestra Visión:</strong> Ser líderes en la región en venta de productos educativos, con alto nivel de confianza y servicio.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <div>
+                            <p class="text-2xl font-bold text-orange-500">1,234+</p>
+                            <p class="text-gray-600">Clientes Satisfechos</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl font-bold text-orange-500">5,000+</p>
+                            <p class="text-gray-600">Productos en Catálogo</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl font-bold text-orange-500">4.9/5</p>
+                            <p class="text-gray-600">Calificación Promedio</p>
+                        </div>
+                    </div>
+                    <a href="nosotros.html" class="bg-orange-500 hover:bg-orange-600 text-white font-bold py-3 px-8 rounded-lg inline-block transition">
+                        Conoce Más Sobre Nosotros
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="bg-orange-500 text-white py-16 md:py-20">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">Mantente Informado</h2>
+            <p class="text-orange-100 mb-8">Suscríbete a nuestro newsletter para recibir promociones exclusivas, recomendaciones de libros y novedades.</p>
+            
+            <form class="flex flex-col sm:flex-row gap-3 justify-center">
+                <input type="email" placeholder="Tu correo electrónico" class="flex-1 px-4 py-3 rounded-lg text-gray-800 focus:outline-none focus:ring-2 focus:ring-orange-300" required>
+                <button type="submit" class="bg-white text-orange-500 font-bold py-3 px-8 rounded-lg hover:bg-gray-100 transition">
+                    Suscribirse
+                </button>
+            </form>
+            <p class="text-xs text-orange-100 mt-4">No compartiemos tu correo. Puedes desuscribirte en cualquier momento.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <!-- About -->
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-8 h-8 bg-orange-500 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-book text-white"></i>
+                        </div>
+                        <h3 class="text-white text-lg font-bold">RISITAS</h3>
+                    </div>
+                    <p class="text-sm text-gray-400">
+                        Librería dedicada a brindar productos educativos de calidad con servicio cercano.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-white font-bold mb-4">Links Rápidos</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="text-gray-400 hover:text-orange-500 transition">Inicio</a></li>
+                        <li><a href="#productos" class="text-gray-400 hover:text-orange-500 transition">Productos</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-orange-500 transition">Blog</a></li>
+                        <li><a href="#nosotros" class="text-gray-400 hover:text-orange-500 transition">Sobre Nosotros</a></li>
+                        <li><a href="#contacto" class="text-gray-400 hover:text-orange-500 transition">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <!-- Categories -->
+                <div>
+                    <h4 class="text-white font-bold mb-4">Categorías</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="text-gray-400 hover:text-orange-500 transition">Escolares</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-orange-500 transition">Literatura</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-orange-500 transition">Infantiles</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-orange-500 transition">Artículos de Oficina</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-orange-500 transition">Material Didáctico</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-white font-bold mb-4">Contacto</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-start space-x-2">
+                            <i class="fas fa-map-marker-alt text-orange-500 mt-1"></i>
+                            <span>Av. Holanda S/N, Catac, Recuay, Áncash, Perú</span>
+                        </li>
+                        <li class="flex items-center space-x-2">
+                            <i class="fas fa-phone text-orange-500"></i>
+                            <a href="tel:+51" class="text-gray-400 hover:text-orange-500 transition">+51 XXX XXX XXX</a>
+                        </li>
+                        <li class="flex items-center space-x-2">
+                            <i class="fas fa-envelope text-orange-500"></i>
+                            <a href="mailto:info@risitas.com" class="text-gray-400 hover:text-orange-500 transition">info@risitas.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Divider -->
+            <div class="border-t border-gray-800 pt-8">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm text-gray-400 text-center md:text-left">
+                    <p>&copy; 2024 RISITAS. Todos los derechos reservados.</p>
+                    <div class="flex justify-center space-x-6">
+                        <a href="#" class="hover:text-orange-500 transition">Política de Privacidad</a>
+                        <a href="#" class="hover:text-orange-500 transition">Términos de Uso</a>
+                    </div>
+                    <div class="text-right hidden md:block">
+                        <p>Desarrollado con <i class="fas fa-heart text-orange-500"></i> para la educación</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scroll-to-top" class="fixed bottom-8 right-8 bg-orange-500 text-white p-3 rounded-full shadow-lg hover:bg-orange-600 hidden transition z-40" onclick="scrollToTop()">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // Scroll to Top Button
+        window.addEventListener('scroll', function() {
+            const button = document.getElementById('scroll-to-top');
+            if (window.scrollY > 300) {
+                button.classList.remove('hidden');
+            } else {
+                button.classList.add('hidden');
+            }
+        });
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Cart Management
+        let cart = JSON.parse(localStorage.getItem('cart') || '[]');
+
+        function addToCart(productId) {
+            const products = {
+                1: { name: 'Cien Años de Soledad', price: 45.00 },
+                2: { name: 'Don Quijote de la Mancha', price: 52.00 },
+                3: { name: '1984', price: 38.00 },
+                4: { name: 'Orgullo y Prejuicio', price: 48.00 }
+            };
+
+            const productData = products[productId];
+            if (!productData) return;
+
+            let cart = JSON.parse(localStorage.getItem('cart') || '[]');
+            const existingProduct = cart.find(p => p.id === productId);
+
+            if (existingProduct) {
+                existingProduct.quantity += 1;
+            } else {
+                cart.push({
+                    id: productId,
+                    title: productData.name,
+                    price: productData.price,
+                    quantity: 1,
+                });
+            }
+
+            localStorage.setItem('cart', JSON.stringify(cart));
+            updateCartCount();
+            alert('✅ ' + productData.name + ' agregado al carrito');
+        }
+
+        function updateCartCount() {
+            const cart = JSON.parse(localStorage.getItem('cart') || '[]');
+            const total = cart.reduce((sum, item) => sum + item.quantity, 0);
+            document.querySelectorAll('.cart-count').forEach(el => {
+                el.textContent = total;
+            });
+        }
+
+        // Initialize on page load
+        window.addEventListener('load', updateCartCount);
+    </script>
+</body>
+</html>

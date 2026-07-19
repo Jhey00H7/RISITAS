@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - RISITAS Librería</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gradient-to-br from-orange-50 to-orange-100 min-h-screen flex items-center justify-center p-4">
+    <div class="w-full max-w-md">
+        <!-- Logo -->
+        <div class="text-center mb-8">
+            <div class="inline-block bg-orange-500 rounded-lg p-4 mb-4">
+                <i class="fas fa-book text-white text-4xl"></i>
+            </div>
+            <h1 class="text-3xl font-bold text-gray-800">RISITAS</h1>
+            <p class="text-gray-600 mt-2">Crea tu cuenta</p>
+        </div>
+
+        <!-- Register Card -->
+        <div class="bg-white rounded-lg shadow-xl overflow-hidden">
+            <!-- Header -->
+            <div class="bg-gradient-to-r from-orange-500 to-orange-600 p-6 text-white">
+                <h2 class="text-2xl font-bold">Regístrate</h2>
+                <p class="text-orange-100">Únete a nuestra comunidad de lectores</p>
+            </div>
+
+            <!-- Form -->
+            <div class="p-8">
+                <form id="register-form" class="space-y-4" novalidate>
+                    <!-- Full Name -->
+                    <div>
+                        <label for="name" class="block text-gray-700 font-semibold mb-2">Nombre Completo</label>
+                        <input id="name" name="name" type="text" placeholder="Tu nombre" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500" required>
+                    </div>
+
+                    <!-- Email -->
+                    <div>
+                        <label for="email" class="block text-gray-700 font-semibold mb-2">Correo Electrónico</label>
+                        <input id="email" name="email" type="email" placeholder="tu@email.com" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500" required>
+                    </div>
+
+                    <!-- Phone -->
+                    <div>
+                        <label for="phone" class="block text-gray-700 font-semibold mb-2">Teléfono</label>
+                        <input id="phone" name="phone" type="tel" placeholder="+51 XXX XXX XXX" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500">
+                    </div>
+
+                    <!-- Password -->
+                    <div>
+                        <label for="password" class="block text-gray-700 font-semibold mb-2">Contraseña</label>
+                        <input id="password" name="password" type="password" placeholder="Mínimo 8 caracteres" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500" required>
+                        <ul class="mt-2 text-xs text-gray-600 space-y-1">
+                            <li>✓ Mínimo 8 caracteres</li>
+                            <li>✓ Incluir mayúsculas y minúsculas</li>
+                            <li>✓ Incluir números</li>
+                        </ul>
+                    </div>
+
+                    <!-- Confirm Password -->
+                    <div>
+                        <label for="password_confirmation" class="block text-gray-700 font-semibold mb-2">Confirmar Contraseña</label>
+                        <input id="password_confirmation" name="password_confirmation" type="password" placeholder="Confirma tu contraseña" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500" required>
+                    </div>
+
+                    <!-- Terms -->
+                    <label class="flex items-start gap-3">
+                        <input type="checkbox" id="terms" class="form-checkbox text-orange-500 rounded mt-1" required>
+                        <span class="text-sm text-gray-700">
+                            Acepto los <a href="#" class="text-orange-500 hover:text-orange-600 font-semibold">Términos y Condiciones</a> y la <a href="#" class="text-orange-500 hover:text-orange-600 font-semibold">Política de Privacidad</a>
+                        </span>
+                    </label>
+
+                    <!-- Newsletter -->
+                    <label class="flex items-center gap-3">
+                        <input type="checkbox" id="newsletter" class="form-checkbox text-orange-500 rounded">
+                        <span class="text-sm text-gray-700">Deseo recibir notificaciones sobre promociones y novedades</span>
+                    </label>
+
+                    <!-- Register Button -->
+                    <button type="submit" class="w-full bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-600 hover:to-orange-700 text-white font-bold py-3 rounded-lg transition mt-6">
+                        Crear Cuenta
+                    </button>
+                </form>
+
+                <!-- Divider -->
+                <div class="flex items-center my-6">
+                    <div class="flex-1 border-t border-gray-300"></div>
+                    <span class="px-4 text-gray-500 text-sm">O regístrate con</span>
+                    <div class="flex-1 border-t border-gray-300"></div>
+                </div>
+
+                <!-- Social Register -->
+                <div class="space-y-3">
+                    <button onclick="socialRegister('Google')" type="button" class="w-full flex items-center justify-center gap-3 px-4 py-2 border-2 border-gray-300 rounded-lg hover:border-orange-500 hover:bg-orange-50 transition font-semibold text-gray-700">
+                        <i class="fab fa-google text-red-500"></i>
+                        Google
+                    </button>
+                    <button onclick="socialRegister('Facebook')" type="button" class="w-full flex items-center justify-center gap-3 px-4 py-2 border-2 border-gray-300 rounded-lg hover:border-orange-500 hover:bg-orange-50 transition font-semibold text-gray-700">
+                        <i class="fab fa-facebook text-blue-600"></i>
+                        Facebook
+                    </button>
+                </div>
+
+                <!-- Login Link -->
+                <div class="text-center mt-6 pt-6 border-t border-gray-200">
+                    <p class="text-gray-600">¿Ya tienes cuenta? <a href="login.html" class="text-orange-500 hover:text-orange-600 font-bold">Inicia sesión</a></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Info Box -->
+        <div class="mt-6 p-4 bg-white rounded-lg shadow-md">
+            <p class="text-xs text-gray-600 text-center">
+                <i class="fas fa-shield-alt text-orange-500 mr-2"></i>
+                Tu información está protegida con los más altos estándares de seguridad
+            </p>
+        </div>
+    </div>
+
+    <script>
+        const registerForm = document.getElementById('register-form');
+        const nameInput = document.getElementById('name');
+        const emailInput = document.getElementById('email');
+        const phoneInput = document.getElementById('phone');
+        const passwordInput = document.getElementById('password');
+        const passwordConfirmationInput = document.getElementById('password_confirmation');
+        const termsInput = document.getElementById('terms');
+        const newsletterInput = document.getElementById('newsletter');
+
+        function getUsers() {
+            return JSON.parse(localStorage.getItem('risitas_users') || '[]');
+        }
+
+        function saveUsers(users) {
+            localStorage.setItem('risitas_users', JSON.stringify(users));
+        }
+
+        function saveSession(user) {
+            localStorage.setItem('user', JSON.stringify(user));
+        }
+
+        function isValidPassword(password) {
+            return password.length >= 8
+                && /[a-z]/.test(password)
+                && /[A-Z]/.test(password)
+                && /[0-9]/.test(password);
+        }
+
+        function handleRegister(event) {
+            event.preventDefault();
+
+            const name = nameInput.value.trim();
+            const email = emailInput.value.trim().toLowerCase();
+            const phone = phoneInput.value.trim();
+            const password = passwordInput.value;
+            const passwordConfirmation = passwordConfirmationInput.value;
+
+            if (!name || !email || !password || !passwordConfirmation) {
+                alert('Completa los campos obligatorios.');
+                return;
+            }
+
+            if (!termsInput.checked) {
+                alert('Debes aceptar los términos y condiciones.');
+                return;
+            }
+
+            if (!email.includes('@')) {
+                alert('Ingresa un correo válido.');
+                return;
+            }
+
+            if (password !== passwordConfirmation) {
+                alert('Las contraseñas no coinciden.');
+                return;
+            }
+
+            if (!isValidPassword(password)) {
+                alert('La contraseña debe tener al menos 8 caracteres, mayúsculas, minúsculas y números.');
+                return;
+            }
+
+            const users = getUsers();
+            const exists = users.some(user => user.email === email);
+
+            if (exists) {
+                alert('Ya existe una cuenta con este correo.');
+                return;
+            }
+
+            const newUser = {
+                name,
+                email,
+                phone,
+                password,
+                newsletter: newsletterInput.checked,
+                role: 'client'
+            };
+
+            users.push(newUser);
+            saveUsers(users);
+            saveSession({
+                logged: true,
+                name,
+                email,
+                role: 'client'
+            });
+
+            alert('✅ Cuenta creada exitosamente. ¡Bienvenido a RISITAS!');
+            window.location.href = 'index.html';
+        }
+
+        function socialRegister(provider) {
+            alert(`Registrándote con ${provider}...`);
+            saveSession({ logged: true, provider: provider });
+            window.location.href = 'index.html';
+        }
+
+        registerForm.addEventListener('submit', handleRegister);
+    </script>
+</body>
+</html>

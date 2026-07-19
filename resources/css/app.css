@@ -1,0 +1,112 @@
+/* Custom CSS for RISITAS */
+
+:root {
+    --color-primary: #F97316;
+    --color-primary-dark: #EA580C;
+    --color-secondary: #FFFFFF;
+    --color-tertiary: #F3F4F6;
+    --color-text: #1F2937;
+    --color-text-light: #6B7280;
+}
+
+/* Animations */
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--color-text);
+    background-color: #f9fafb;
+}
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Links */
+a {
+    transition: all 0.3s ease;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+    line-height: 1.2;
+}
+
+/* Buttons */
+.btn-group {
+    display: flex;
+    gap: 1rem;
+}
+
+/* Cards */
+.card {
+    animation: slideIn 0.3s ease;
+}
+
+/* Input Fields */
+input::placeholder,
+textarea::placeholder {
+    color: #d1d5db;
+}
+
+/* Utility Classes */
+.line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.line-clamp-3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* Dark Mode (optional) */
+@media (prefers-color-scheme: dark) {
+    body {
+        background-color: #111827;
+        color: #f3f4f6;
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hidden-mobile {
+        display: none;
+    }
+}
+
+@media (max-width: 640px) {
+    .hidden-sm {
+        display: none;
+    }
+}

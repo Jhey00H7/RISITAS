@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <rect width="800" height="800" fill="#fef3c7"/>
+  <rect x="80" y="80" width="640" height="640" rx="40" fill="#ffffff" stroke="#f59e0b" stroke-width="12"/>
+  <path d="M250 560c30-120 85-220 150-220s120 100 150 220" fill="#f59e0b" opacity="0.25"/>
+  <circle cx="400" cy="320" r="110" fill="#f59e0b" opacity="0.2"/>
+  <text x="400" y="420" text-anchor="middle" font-family="Segoe UI, Arial" font-size="42" font-weight="700" fill="#b45309">RISITAS</text>
+  <text x="400" y="480" text-anchor="middle" font-family="Segoe UI, Arial" font-size="24" fill="#78350f">Sin imagen disponible</text>
+</svg>

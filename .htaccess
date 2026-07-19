@@ -1,0 +1,15 @@
+<IfModule mod_rewrite.c>
+    Options -MultiViews -Indexes
+    DirectoryIndex /public/index.php
+    RewriteEngine On
+    RewriteBase /
+
+    # Redirect legacy root HTML page requests to Laravel routes.
+    RewriteRule ^(index|productos|carrito|checkout|blog|contacto|nosotros|login|registro)\.html$ /$1 [R=301,L]
+
+    # Do not rewrite requests already targeting public/
+    RewriteCond %{REQUEST_URI} !^/public/
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^ public%{REQUEST_URI} [L]
+</IfModule>

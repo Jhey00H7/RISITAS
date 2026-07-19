@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - RISITAS Librería</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-50">
+    <script>
+        if (window.location.pathname.endsWith('/checkout.html')) {
+            window.location.replace('/checkout');
+        }
+    </script>
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="index.html" class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-orange-500 rounded-lg flex items-center justify-center">
+                        <i class="fas fa-book text-white text-lg"></i>
+                    </div>
+                    <span class="text-xl font-bold text-gray-800 hidden sm:inline">RISITAS</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Progress Indicator -->
+    <div class="bg-white shadow-md py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-4 flex-1">
+                    <div class="w-8 h-8 rounded-full bg-orange-500 text-white flex items-center justify-center font-bold">1</div>
+                    <span class="text-sm font-semibold text-gray-700">Envío</span>
+                </div>
+                <div class="flex-1 h-1 bg-gray-300 mx-2"></div>
+                <div class="flex items-center space-x-4 flex-1">
+                    <div class="w-8 h-8 rounded-full bg-gray-300 text-gray-600 flex items-center justify-center font-bold">2</div>
+                    <span class="text-sm font-semibold text-gray-500">Pago</span>
+                </div>
+                <div class="flex-1 h-1 bg-gray-300 mx-2"></div>
+                <div class="flex items-center space-x-4 flex-1">
+                    <div class="w-8 h-8 rounded-full bg-gray-300 text-gray-600 flex items-center justify-center font-bold">3</div>
+                    <span class="text-sm font-semibold text-gray-500">Confirmación</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Content -->
+    <section class="py-12 md:py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Checkout Form -->
+                <div class="lg:col-span-2 space-y-6">
+                    <!-- Shipping Information -->
+                    <div class="bg-white rounded-lg shadow-md p-8">
+                        <h2 class="text-2xl font-bold text-gray-800 mb-6">Información de Envío</h2>
+                        <form class="space-y-4">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <input type="text" placeholder="Nombre Completo" class="px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500" required>
+                                <input type="email" placeholder="Correo Electrónico" class="px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500" required>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <input type="tel" placeholder="Teléfono" class="px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500" required>
+                                <input type="text" placeholder="Número de Documento" class="px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500" required>
+                            </div>
+
+                            <input type="text" placeholder="Dirección" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500" required>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                                <select class="px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500" required>
+                                    <option>Selecciona Provincia</option>
+                                    <option>Recuay</option>
+                                    <option>Huaraz</option>
+                                    <option>Independencia</option>
+                                </select>
+                                <select class="px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500" required>
+                                    <option>Selecciona Distrito</option>
+                                    <option>Catac</option>
+                                    <option>Otro Distrito</option>
+                                </select>
+                                <input type="text" placeholder="Código Postal" class="px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500" required>
+                            </div>
+
+                            <textarea placeholder="Notas de entrega (opcional)" rows="3" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500"></textarea>
+                        </form>
+                    </div>
+
+                    <!-- Shipping Method -->
+                    <div class="bg-white rounded-lg shadow-md p-8">
+                        <h2 class="text-2xl font-bold text-gray-800 mb-6">Método de Envío</h2>
+                        <div class="space-y-3">
+                            <label class="flex items-center p-4 border-2 border-orange-500 rounded-lg cursor-pointer bg-orange-50">
+                                <input type="radio" name="shipping" checked class="form-radio text-orange-500">
+                                <div class="ml-4">
+                                    <p class="font-semibold text-gray-800">Envío Local Gratis</p>
+                                    <p class="text-sm text-gray-600">Entrega en Catac en 24 horas</p>
+                                </div>
+                                <span class="ml-auto font-bold text-green-600">Gratis</span>
+                            </label>
+                            <label class="flex items-center p-4 border-2 border-gray-300 rounded-lg cursor-pointer hover:border-orange-300">
+                                <input type="radio" name="shipping" class="form-radio text-orange-500">
+                                <div class="ml-4">
+                                    <p class="font-semibold text-gray-800">Envío Otras Provincias</p>
+                                    <p class="text-sm text-gray-600">3-5 días hábiles</p>
+                                </div>
+                                <span class="ml-auto font-bold text-gray-800">S/ 15.00</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Payment Method -->
+                    <div class="bg-white rounded-lg shadow-md p-8">
+                        <h2 class="text-2xl font-bold text-gray-800 mb-6">Método de Pago</h2>
+                        <div class="space-y-3">
+                            <label class="flex items-center p-4 border-2 border-orange-500 rounded-lg cursor-pointer bg-orange-50">
+                                <input type="radio" name="payment" checked class="form-radio text-orange-500">
+                                <i class="fas fa-credit-card text-orange-500 text-2xl ml-4"></i>
+                                <div class="ml-4">
+                                    <p class="font-semibold text-gray-800">Tarjeta de Crédito/Débito</p>
+                                    <p class="text-sm text-gray-600">Visa, Mastercard, Amex</p>
+                                </div>
+                            </label>
+                            <label class="flex items-center p-4 border-2 border-gray-300 rounded-lg cursor-pointer hover:border-orange-300">
+                                <input type="radio" name="payment" class="form-radio text-orange-500">
+                                <i class="fas fa-university text-blue-600 text-2xl ml-4"></i>
+                                <div class="ml-4">
+                                    <p class="font-semibold text-gray-800">Transferencia Bancaria</p>
+                                    <p class="text-sm text-gray-600">Depósito directo</p>
+                                </div>
+                            </label>
+                            <label class="flex items-center p-4 border-2 border-gray-300 rounded-lg cursor-pointer hover:border-orange-300">
+                                <input type="radio" name="payment" class="form-radio text-orange-500">
+                                <i class="fas fa-hand-holding-usd text-green-600 text-2xl ml-4"></i>
+                                <div class="ml-4">
+                                    <p class="font-semibold text-gray-800">Pago Contra Entrega</p>
+                                    <p class="text-sm text-gray-600">Paga cuando recibas</p>
+                                </div>
+                            </label>
+                            <label class="flex items-center p-4 border-2 border-gray-300 rounded-lg cursor-pointer hover:border-orange-300">
+                                <input type="radio" name="payment" class="form-radio text-orange-500">
+                                <i class="fab fa-paypal text-blue-500 text-2xl ml-4"></i>
+                                <div class="ml-4">
+                                    <p class="font-semibold text-gray-800">PayPal</p>
+                                    <p class="text-sm text-gray-600">Pago seguro con PayPal</p>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Order Summary Sidebar -->
+                <div class="bg-white rounded-lg shadow-md p-8 h-fit sticky top-20">
+                    <h3 class="text-xl font-bold text-gray-800 mb-6">Resumen de Orden</h3>
+                    
+                    <div class="space-y-3 mb-6 pb-6 border-b border-gray-200" id="orderItems">
+                        <div class="flex justify-between text-sm text-gray-600">
+                            <span>Cargando productos...</span>
+                        </div>
+                    </div>
+
+                    <div class="space-y-4 mb-6 pb-6 border-b border-gray-200">
+                        <div class="flex justify-between text-gray-700">
+                            <span>Subtotal:</span>
+                            <span class="font-semibold" id="subtotal">S/ 0.00</span>
+                        </div>
+                        <div class="flex justify-between text-gray-700">
+                            <span>Impuesto (18%):</span>
+                            <span class="font-semibold" id="tax">S/ 0.00</span>
+                        </div>
+                        <div class="flex justify-between text-gray-700">
+                            <span>Envío:</span>
+                            <span class="font-semibold" id="shipping">Gratis</span>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-between text-2xl font-bold text-gray-800 mb-8">
+                        <span>Total:</span>
+                        <span class="text-orange-500" id="total">S/ 0.00</span>
+                    </div>
+
+                    <button onclick="completeOrder()" class="w-full bg-orange-500 hover:bg-orange-600 text-white font-bold py-3 rounded-lg transition mb-3">
+                        Completar Pedido
+                    </button>
+
+                    <a href="carrito.html" class="block text-center text-orange-500 hover:text-orange-600 font-semibold">
+                        ← Volver al Carrito
+                    </a>
+
+                    <div class="mt-6 p-4 bg-blue-50 rounded-lg">
+                        <p class="text-xs text-blue-800">
+                            <i class="fas fa-lock mr-2"></i>
+                            Tus datos están protegidos con encriptación SSL
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-12 mt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <p>&copy; 2024 RISITAS. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function loadOrderSummary() {
+            const cart = JSON.parse(localStorage.getItem('cart') || '[]');
+            const orderItemsDiv = document.getElementById('orderItems');
+            
+            if (cart.length === 0) {
+                orderItemsDiv.innerHTML = '<p class="text-gray-600">No hay productos en el carrito</p>';
+                return;
+            }
+
+            let html = '';
+            let subtotal = 0;
+            cart.forEach(item => {
+                const itemName = item.title || item.name || 'Producto';
+                const itemTotal = item.price * item.quantity;
+                subtotal += itemTotal;
+                html += `
+                    <div class="flex justify-between text-sm">
+                        <span class="text-gray-600">${item.quantity}x ${itemName}</span>
+                        <span class="font-semibold">S/ ${itemTotal.toFixed(2)}</span>
+                    </div>
+                `;
+            });
+
+            orderItemsDiv.innerHTML = html;
+            
+            const tax = subtotal * 0.18;
+            const total = subtotal + tax;
+
+            document.getElementById('subtotal').textContent = `S/ ${subtotal.toFixed(2)}`;
+            document.getElementById('tax').textContent = `S/ ${tax.toFixed(2)}`;
+            document.getElementById('total').textContent = `S/ ${total.toFixed(2)}`;
+        }
+
+        function completeOrder() {
+            alert('✅ Pedido completado exitosamente. Número de seguimiento: #RIS' + Math.random().toString(36).substr(2, 9).toUpperCase());
+            localStorage.removeItem('cart');
+            window.location.href = 'index.html';
+        }
+
+        window.addEventListener('load', loadOrderSummary);
+    </script>
+</body>
+</html>
